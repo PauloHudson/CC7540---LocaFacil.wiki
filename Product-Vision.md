@@ -54,15 +54,15 @@ Os principais objetivos do LocaFácil são:
 
 O LocaFácil oferece as seguintes funcionalidades principais:
 
-- **Gestão de usuários:** Cadastro, autenticação e gerenciamento de perfis de pessoas físicas e empresas, com validação de documentos e histórico de locações.
+- **Gestão de usuários:** Cadastro, autenticação e gerenciamento de perfis de pessoas físicas e empresas
 
 - **Catálogo de produtos:** Visualização detalhada de automóveis e eletrônicos disponíveis para locação, incluindo descrições, fotos, especificações técnicas, disponibilidade em tempo real e valores.
 
 - **Sistema de locação:** Seleção de produtos, definição de período de locação, cálculo automático de valores, escolha de seguros (para automóveis) e geração de contratos digitais.
 
-- **Soluções de pagamento:** Integração com gateways de pagamento para processar transações via cartão de crédito, débito, PIX e boleto, com confirmação imediata e segurança de dados.
+- **Soluções de pagamento:** Integração com gateways de pagamento para processar transações via cartão de crédito, débito, PIX e boleto, com confirmação imediata
 
-- **Emissão de documentos fiscais:** Geração automática de notas fiscais eletrônicas (NF-e) para todas as locações concluídas, garantindo conformidade legal e transparência.
+- **Emissão de documentos fiscais:** Geração automática de notas fiscais eletrônicas (NF-e) para todas as locações concluídas
 
 ---
 
