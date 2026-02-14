@@ -42,8 +42,6 @@ O público-alvo do LocaFácil é composto por dois perfis principais:
 
 Os principais objetivos do LocaFácil são:
 
-- **Posicionamento competitivo:** Estabelecer-se como uma plataforma de referência no mercado de locação, diferenciando-se pela usabilidade, transparência de preços e variedade de produtos disponíveis.
-
 - **Experiência do usuário:** Proporcionar uma jornada de locação simples, intuitiva e rápida, desde o cadastro até a devolução do item, com suporte eficiente e informações claras em todas as etapas.
 
 ---
@@ -70,6 +68,7 @@ O LocaFácil oferece as seguintes funcionalidades principais:
 
 **Estabelece condições mensuráveis que permitem avaliar se o produto atende aos objetivos propostos, considerando usabilidade, adoção e valor entregue aos usuários.**
 
-O sistema será considerado bem-sucedido ao atingir taxa mínima de 80% de conclusão do cadastro, alcançar NPS de 7.0/10, obter 500 usuários cadastrados em 6 meses com conversão de 40% e gerar receita mínima de R$ 50.000 no primeiro semestre com ticket médio de R$ 200 por locação.
+
+O sistema será considerado bem-sucedido ao atingir taxa mínima de 80% de conclusão do cadastro, alcançar NPS de 7.0/10, obter 500 usuários cadastrados em 6 meses com conversão de 40%.
 
 ---
