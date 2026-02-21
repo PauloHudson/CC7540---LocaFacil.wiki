@@ -10,29 +10,23 @@
 
 4) Como usuário autenticado, quero iniciar uma locação a partir de um item selecionado, para prosseguir com o processo de reserva do veículo ou eletrônico.
 
-5) Como usuário autenticado, quero informar a data de início e a data de término da locação, para definir o período de uso e permitir o cálculo do valor.
+5) Como usuário autenticado, quero selecionar uma opção de seguro ao locar um veículo, para reduzir riscos e aumentar minha segurança durante o uso.
 
-6) Como usuário autenticado, quero selecionar uma opção de seguro ao locar um veículo, para reduzir riscos e aumentar minha segurança durante o uso.
+6) Como usuário autenticado, quero realizar o pagamento de uma locação escolhendo um método de pagamento, para finalizar a contratação e validar a locação.
 
-7) Como usuário autenticado, quero confirmar a criação da locação, para garantir a reserva do item no período selecionado.
+7) Como usuário autenticado, quero ver o tempo restante da minha locação, para me organizar para devolução e evitar problemas com atraso.
 
-8) Como usuário autenticado, quero realizar o pagamento de uma locação escolhendo um método de pagamento, para finalizar a contratação e validar a locação.
+8) Como administrador, quero acessar um painel administrativo, para gerenciar os recursos do sistema de forma centralizada.
 
-9) Como usuário autenticado, quero ver o tempo restante da minha locação, para me organizar para devolução e evitar problemas com atraso.
+9) Como administrador, quero cadastrar um veículo ou eletrônico com suas informações, para disponibilizá-lo para locação na plataforma.
 
-10) Como usuário autenticado, quero cancelar uma locação quando permitido, para evitar cobranças e liberar o item caso eu não vá utilizá-lo.
+10) Como administrador, quero listar os veículos e eletrônicos cadastrados, para auditar e controlar o catálogo disponível.
 
-11) Como administrador, quero acessar um painel administrativo, para gerenciar os recursos do sistema de forma centralizada.
+11) Como administrador, quero listar usuários cadastrados, para acompanhar a base de clientes e administrar permissões.
 
-12) Como administrador, quero cadastrar um veículo ou eletrônico com suas informações, para disponibilizá-lo para locação na plataforma.
+12) Como administrador, quero tornar um usuário administrador, para delegar tarefas de gestão do sistema.
 
-13) Como administrador, quero listar os veículos e eletrônicos cadastrados, para auditar e controlar o catálogo disponível.
-
-14) Como administrador, quero listar usuários cadastrados, para acompanhar a base de clientes e administrar permissões.
-
-15) Como administrador, quero tornar um usuário administrador, para delegar tarefas de gestão do sistema.
-
-16) Como administrador, quero desativar um usuário, para impedir o uso indevido do sistema e manter a segurança operacional.
+13) Como administrador, quero desativar um usuário, para impedir o uso indevido do sistema e manter a segurança operacional.
 
 ---
 
@@ -46,29 +40,15 @@
 | 2  | Login | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Depende logicamente de 1, mas tecnicamente independente |
 | 3  | Listar itens disponíveis | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade core, bem delimitada |
 | 4  | Iniciar locação | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Integra com histórias 5, 6 e 7 mas é independente |
-| 5  | Definir datas | ⚠️ | ✅ | ✅ | ✅ | ✅ | ✅ | Fortemente acoplada a 4 e 7 |
-| 6  | Selecionar seguro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Opcional, pode ser implementada separadamente |
-| 7  | Confirmar locação | ⚠️ | ✅ | ✅ | ✅ | ✅ | ✅ | Depende de 4 e 5, parte do fluxo de locação |
-| 8  | Realizar pagamento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Independente mas depende logicamente de 7 |
-| 9  | Ver tempo restante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Feature adicional sobre locação existente |
-| 10 | Cancelar locação | ✅ | ✅ | ✅ | ⚠️ | ✅ | ✅ | Estimativa depende de regras de negócio (reembolso, prazo) |
-| 11 | Acessar painel admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | História de infraestrutura, bem definida |
-| 12 | Cadastrar item | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 13 | Listar itens (admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 14 | Listar usuários | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 15 | Tornar admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
-| 16 | Desativar usuário | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
-
-**Legenda:**  
-✅ Atende ao critério  
-⚠️ Atenção necessária
-
-### Observações Gerais
-
-- As histórias **4, 5 e 7** formam um fluxo coeso de locação. Considerar agrupar em um épico "Processo de Locação" para facilitar planejamento.
-- História **10** (cancelar locação) precisa de definição clara de regras de negócio antes da estimativa.
-- Todas as histórias são **testáveis** com cenários Gherkin claros.
-- Formato **Como/Quero/Para** está consistente em todas.
+| 5  | Selecionar seguro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Opcional, pode ser implementada separadamente |
+| 6  | Realizar pagamento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Independente mas depende logicamente de 7 |
+| 7  | Ver tempo restante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Feature adicional sobre locação existente |
+| 8 | Acessar painel admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | História de infraestrutura, bem definida |
+| 9 | Cadastrar item | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
+| 10 | Listar itens (admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
+| 11 | Listar usuários | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
+| 12 | Tornar admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
+| 13 | Desativar usuário | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
 
 ---
 
@@ -122,21 +102,6 @@
 Nenhuma das histórias listadas foi classificada como "Won't Have" nesta entrega. Todas são pertinentes ao domínio e podem ser entregues em fases subsequentes conforme prioridade.
 
 **Sugestão:** Se o prazo for extremamente curto (MVP de 2 semanas), considerar mover **15 e 16** para Won't temporariamente.
-
----
-
-## Resumo da Priorização
-
-| Prioridade | Histórias |
-|------------|-----------|
-| **Must Have (M)** | 1, 2, 3, 4, 5, 7, 8, 11, 12, 13, 14 |
-| **Should Have (S)** | 6, 9 |
-| **Could Have (C)** | 10, 15, 16 |
-| **Won't Have (W)** | — |
-
-**Total Must:** 11 histórias  
-**Total Should:** 2 histórias  
-**Total Could:** 3 histórias
 
 ---
 
