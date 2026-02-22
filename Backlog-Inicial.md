@@ -34,21 +34,24 @@
 
 ### Conformidade com INVEST
 
-| ID | História | Independente | Negociável | Valiosa | Estimável | Pequena | Testável | Observações |
-|----|----------|--------------|------------|---------|-----------|-------|----------|-------------|
-| 1  | Cadastro de visitante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | História bem definida e independente |
-| 2  | Login | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Depende logicamente de 1, mas tecnicamente independente |
-| 3  | Listar itens disponíveis | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade core, bem delimitada |
-| 4  | Iniciar locação | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Integra com histórias 5, 6 e 7 mas é independente |
-| 5  | Selecionar seguro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Opcional, pode ser implementada separadamente |
-| 6  | Realizar pagamento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Independente mas depende logicamente de 7 |
-| 7  | Ver tempo restante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Feature adicional sobre locação existente |
-| 8 | Acessar painel admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | História de infraestrutura, bem definida |
-| 9 | Cadastrar item | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 10 | Listar itens (admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 11 | Listar usuários | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | CRUD básico, independente |
-| 12 | Tornar admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
-| 13 | Desativar usuário | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Funcionalidade atômica |
+| ID | História | Independente | Negociável | Valiosa | Estimável | Pequena | Testável |
+|----|----------|--------------|------------|---------|-----------|---------|----------|
+| 1  | Cadastro de visitante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 2  | Login | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 3  | Listar itens disponíveis | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 4  | Iniciar locação | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 5  | Selecionar seguro | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 6  | Realizar pagamento | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 7  | Ver tempo restante | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 8  | Acessar painel admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 9  | Cadastrar item | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 10 | Listar itens (admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 11 | Listar usuários | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 12 | Tornar admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| 13 | Desativar usuário | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
+**Observação (para manter INVEST):**  
+As histórias **4, 5, 6 e 7** dependem de existir uma **locação criada com datas**. Como a lista não possui uma história explícita de “definir datas” e “confirmar criação”, isso deve ser tratado como **critério de aceite** dentro da História 4 (iniciar locação), garantindo que ela permaneça estimável e testável.
 
 ---
 
@@ -61,16 +64,14 @@
 | 1  | Cadastro de usuário | Sem conta não há identificação do cliente nem como associar locações/pagamentos |
 | 2  | Login | Requisito básico para acesso seguro às funcionalidades |
 | 3  | Listar veículos e eletrônicos disponíveis | Sem catálogo não existe jornada de escolha/locação |
-| 4  | Iniciar locação | Ponto de entrada do processo principal do sistema |
-| 5  | Definir datas | Necessário para disponibilidade, cálculo e contrato da locação |
-| 7  | Confirmar locação | Transforma intenção em locação registrada (núcleo do negócio) |
-| 8  | Realizar pagamento | Sem pagamento a locação não se concretiza (valor para o negócio) |
-| 11 | Acessar painel admin | Sem isso não há como operar o sistema e manter catálogo/usuários |
-| 12 | Cadastrar veículo/eletrônico | Necessário para existir oferta no catálogo |
-| 13 | Listar itens cadastrados (admin) | Controle operacional mínimo do catálogo |
-| 14 | Listar usuários (admin) | Administração e suporte básico (visão e controle da base) |
+| 4  | Iniciar locação | É o início do processo principal; deve incluir seleção de datas e confirmação da reserva |
+| 6  | Realizar pagamento | Sem pagamento a locação não se concretiza (valor para o negócio) |
+| 8  | Acessar painel admin | Sem isso não há como operar o sistema e manter catálogo/usuários |
+| 9  | Cadastrar veículo/eletrônico | Necessário para existir oferta no catálogo |
+| 10 | Listar itens cadastrados (admin) | Controle operacional mínimo do catálogo |
+| 11 | Listar usuários (admin) | Administração e suporte básico (visão e controle da base) |
 
-**Justificativa geral:** Compõem o fluxo mínimo "entrar → escolher item → locar → pagar → acompanhar" e o mínimo para o admin operar (manter itens e usuários). Sem esses itens o produto não entrega o valor principal.
+**Justificativa geral:** Compõem o fluxo mínimo "entrar → escolher item → iniciar locação (com datas) → pagar" e o mínimo para o admin operar (manter itens e usuários).
 
 ---
 
@@ -78,10 +79,8 @@
 
 | ID | História | Justificativa |
 |----|----------|---------------|
-| 6  | Selecionar seguro | Agrega valor e reduz risco, porém a locação pode existir sem seguro no MVP (dependendo da regra de negócio) |
-| 9  | Ver tempo restante | Melhora experiência do usuário e reduz atrasos, mas locação funciona sem isso |
-
-**Justificativa geral:** Elevam confiança, experiência e completude da solução, mas o sistema ainda cumpre sua função principal sem eles no primeiro release.
+| 5  | Selecionar seguro | Agrega valor e reduz risco, mas pode ser opcional no MVP |
+| 7  | Ver tempo restante | Melhora experiência do usuário e reduz atrasos, mas locação funciona sem isso |
 
 ---
 
@@ -89,26 +88,20 @@
 
 | ID | História | Justificativa |
 |----|----------|---------------|
-| 10 | Cancelar locação | Agrega flexibilidade e reduz atrito, mas exige regras, estados e impactos financeiros (pode ser postergado para evitar complexidade inicial) |
-| 15 | Tornar usuário administrador | Facilita operação, porém no início pode ser feito manualmente no banco/sistema até maturar o produto |
-| 16 | Desativar usuário | Importante para moderação, mas pode ser tratado manualmente inicialmente ou em fase posterior com regras claras |
-
-**Justificativa geral:** Aumentam conveniência e governança, mas trazem complexidade de regras e estados; são boas para evolução depois que o core estiver estável.
+| 12 | Tornar um usuário administrador | Facilita operação, mas pode ser resolvido manualmente inicialmente |
+| 13 | Desativar um usuário | Importante para moderação, mas pode ser postergado para reduzir complexidade |
 
 ---
 
 ## Won't Have (W) — Fora do escopo desta entrega
 
-Nenhuma das histórias listadas foi classificada como "Won't Have" nesta entrega. Todas são pertinentes ao domínio e podem ser entregues em fases subsequentes conforme prioridade.
-
-**Sugestão:** Se o prazo for extremamente curto (MVP de 2 semanas), considerar mover **15 e 16** para Won't temporariamente.
+Nenhuma das histórias listadas foi classificada como "Won't Have" nesta entrega.
 
 ---
 
 # Critérios de Aceite Funcional e Não Funcional (Gherkin)
 
-
-# HISTÓRIA 1 – CADASTRO
+## HISTÓRIA 1 – CADASTRO
 
 ### Cenário 1: Cadastro com sucesso (pessoa física)
 
@@ -122,7 +115,7 @@ And devo ser redirecionado para a página de login
 And devo receber um e-mail de confirmação
 ```
 
-## Cenário 2: Cadastro com CPF já existente
+### Cenário 2: Cadastro com CPF já existente
 
 ```gherkin
 Given que sou um visitante não autenticado
@@ -132,7 +125,8 @@ Then devo ver a mensagem de erro "CPF já cadastrado"
 And devo permanecer na página de cadastro
 ```
 
-## Cenário 3: Cadastro com e-mail inválido
+### Cenário 3: Cadastro com e-mail inválido
+
 ```gherkin
 Given que sou um visitante não autenticado
 When preencho o campo e-mail com "email_invalido"
@@ -141,16 +135,18 @@ Then devo ver a mensagem de erro "E-mail inválido"
 ```
 
 ### Critérios Não Funcionais
-- RNF-01: Cadastro em até 3 segundos
-- RNF-02: Senha com hash bcrypt
-- RNF-03: Responsivo mobile
-- RNF-04: Validação frontend e backend
+
+- RNF-01: Cadastro em até 3 segundos  
+- RNF-02: Senha com hash bcrypt  
+- RNF-03: Responsivo mobile  
+- RNF-04: Validação frontend e backend  
 
 ---
 
-# HISTÓRIA 2 – LOGIN
+## HISTÓRIA 2 – LOGIN
 
-## Cenário 1: Login válido
+### Cenário 1: Login válido
+
 ```gherkin
 Given que sou um usuário cadastrado com e-mail "user@example.com" e senha "senha123"
 And estou na página de login
@@ -162,7 +158,8 @@ And devo ser redirecionado para a página de listagem de veículos
 And devo ver meu nome no cabeçalho da aplicação
 ```
 
-## Cenário 2: Senha incorreta
+### Cenário 2: Senha incorreta
+
 ```gherkin
 Given que sou um usuário cadastrado com e-mail "user@example.com"
 When preencho o campo e-mail com "user@example.com"
@@ -172,7 +169,8 @@ Then devo ver a mensagem de erro "E-mail ou senha incorretos"
 And devo permanecer na página de login
 ```
 
-## Cenário 3: Usuário inexistente
+### Cenário 3: Usuário inexistente
+
 ```gherkin
 Given que não existe um usuário com e-mail "naoexiste@example.com"
 When tento fazer login com esse e-mail
@@ -180,15 +178,17 @@ Then devo ver a mensagem de erro "E-mail ou senha incorretos"
 ```
 
 ### Critérios Não Funcionais
-- RNF-01: Login em até 2 segundos
-- RNF-05: JWT expira em 24h
-- RNF-06: 5 tentativas em 15min
+
+- RNF-01: Login em até 2 segundos  
+- RNF-05: JWT expira em 24h  
+- RNF-06: 5 tentativas em 15min  
 
 ---
 
-# HISTÓRIA 3 – LISTAR ITENS
+## HISTÓRIA 3 – LISTAR ITENS
 
-## Cenário 1: Listar veículos
+### Cenário 1: Listar veículos
+
 ```gherkin
 Given que sou um usuário autenticado
 And existem 10 veículos disponíveis no sistema
@@ -198,7 +198,8 @@ And cada veículo deve exibir "foto", "nome", "marca", "modelo" e "preço por di
 And devo ver apenas veículos com status "disponível"
 ```
 
-## Cenário 2: Listar eletrônicos
+### Cenário 2: Listar eletrônicos
+
 ```gherkin
 Given que sou um usuário autenticado
 And existem 5 eletrônicos disponíveis no sistema
@@ -207,7 +208,8 @@ Then devo ver a lista com os 5 eletrônicos
 And cada eletrônico deve exibir "foto", "nome", "especificações" e "preço por dia"
 ```
 
-## Cenário 3: Nenhum item disponível
+### Cenário 3: Nenhum item disponível
+
 ```gherkin
 Given que sou um usuário autenticado
 And não existem veículos disponíveis no sistema
@@ -215,288 +217,324 @@ When acesso a página "Veículos"
 Then devo ver a mensagem "Nenhum veículo disponível no momento"
 ```
 
-### RNFs
-- RNF-01: Carregamento até 3s
-- RNF-07: 20 itens por página
-- RNF-08: Imagens WebP
+### Critérios Não Funcionais
+
+- RNF-01: Carregamento até 3s  
+- RNF-07: 20 itens por página  
+- RNF-08: Imagens WebP  
 
 ---
 
-# HISTÓRIA 4 – INICIAR LOCAÇÃO
+## HISTÓRIA 4 – INICIAR LOCAÇÃO
 
-## Cenário 1: Veículo
+> Nota: Como não existe uma história separada de “definir datas” e “confirmar locação” na lista, estes comportamentos são tratados como parte desta história para garantir que o fluxo seja implementável e testável.
+
+### Cenário 1: Iniciar locação de veículo com datas válidas
+
 ```gherkin
 Given que sou um usuário autenticado
 And estou visualizando a listagem de veículos
 When clico no botão "Alugar" de um veículo disponível
 Then devo ser redirecionado para a página de detalhes da locação
 And devo ver as informações completas do veículo selecionado
-And devo ver os campos para inserir "data de início" e "data de término"
+And devo ver os campos "data de início" e "data de término"
 ```
 
-## Cenário 2: Eletrônico
-```gherkin
-Given que sou um usuário autenticado
-And estou visualizando a listagem de eletrônicos
-When clico no botão "Alugar" de um eletrônico disponível
-Then devo ser redirecionado para a página de detalhes da locação
-And devo ver as informações completas do eletrônico selecionado
-And não devo ver a opção de selecionar seguro
-```
+### Cenário 2: Tentar confirmar locação sem preencher datas
 
-### RNFs
-- RNF-01: Navegação < 1s
-- RNF-09: Persistência de estado
-
----
-
-# HISTÓRIA 5 – DEFINIR DATAS
-
-## Cenário 1: Datas válidas
 ```gherkin
 Given que estou na página de detalhes da locação
-When seleciono a data de início como "2026-03-01"
-And seleciono a data de término como "2026-03-10"
-Then devo ver o cálculo automático do valor total
-And devo ver "9 diárias x R$ 150,00 = R$ 1.350,00"
+When clico no botão "Confirmar Locação" sem preencher as datas
+Then devo ver a mensagem de erro "Por favor, preencha as datas"
+And devo permanecer na página de detalhes da locação
 ```
 
-## Cenário 2: Data inválida (passado)
+### Cenário 3: Data final anterior à data inicial
+
 ```gherkin
 Given que estou na página de detalhes da locação
-And a data atual é "2026-02-21"
-When seleciono a data de início como "2026-02-20"
-Then devo ver a mensagem de erro "A data de início não pode ser anterior à data atual"
-```
-
-## Cenário 3: Data final menor que inicial
-```gherkin
-Given que selecionei a data de início como "2026-03-10"
-When seleciono a data de término como "2026-03-05"
+When seleciono a data de início como "2026-03-10"
+And seleciono a data de término como "2026-03-05"
 Then devo ver a mensagem de erro "A data de término deve ser posterior à data de início"
 ```
 
-### RNFs
-- RNF-01
-- RNF-04
-- RNF-10: ISO 8601
-- RNF-11: Bloqueio de datas reservadas
+### Cenário 4: Item indisponível no período
+
+```gherkin
+Given que estou na página de detalhes da locação do veículo "Fiat Uno"
+And o veículo já está reservado de "2026-03-05" a "2026-03-10"
+When seleciono datas de "2026-03-08" a "2026-03-12"
+And clico em "Confirmar Locação"
+Then devo ver a mensagem "Este item não está disponível para o período selecionado"
+And não devo criar a locação
+```
+
+### Critérios Não Funcionais
+
+- RNF-01: Navegação < 1s e confirmação em até 2s  
+- RNF-04: Validação frontend e backend  
+- RNF-10: Datas em ISO 8601  
+- RNF-11: Bloqueio de datas reservadas  
+- RNF-13: Validação de disponibilidade em tempo real  
+- RNF-14: Integridade transacional ao criar locação  
 
 ---
 
-# HISTÓRIA 6 – SEGURO
+## HISTÓRIA 5 – SEGURO
 
-## Cenário 1: Seguro básico
+### Cenário 1: Seguro básico para veículo
+
 ```gherkin
 Given que estou criando uma locação de veículo
 And existem opções de seguro disponíveis
 When seleciono o seguro "Básico - R$ 20,00/dia"
 Then o valor do seguro deve ser adicionado ao total
-And devo ver "Seguro Básico: R$ 180,00 (9 dias)"
 ```
 
-## Cenário 2: Sem seguro
+### Cenário 2: Locação de veículo sem seguro
+
 ```gherkin
 Given que estou criando uma locação de veículo
 When não seleciono nenhum seguro
-Then devo ver um aviso "Você optou por não contratar seguro. Responsabilidade integral em caso de sinistro."
+Then devo ver um aviso "Você optou por não contratar seguro"
 And devo poder prosseguir com a locação
 ```
 
-## Cenário 3: Eletrônico sem seguro
+### Cenário 3: Eletrônico sem seguro
+
 ```gherkin
 Given que estou criando uma locação de eletrônico
 Then não devo ver a opção de contratar seguro
 ```
 
-### RNFs
-- RNF-12
-- RNF-01
+### Critérios Não Funcionais
+
+- RNF-12: Opções de seguro configuráveis  
+- RNF-01: Cálculo atualizado em tempo real  
 
 ---
 
-# HISTÓRIA 7 – CONFIRMAR LOCAÇÃO
+## HISTÓRIA 6 – PAGAMENTO
 
-## Cenário 1: Sucesso
-```gherkin
-Given que preenchi "data de início", "data de término" e "seguro" (se aplicável)
-And o valor total foi calculado
-When clico no botão "Confirmar Locação"
-Then devo ver a mensagem "Locação criada com sucesso"
-And devo ser redirecionado para a página de pagamento
-And a locação deve ter status "Pendente de Pagamento"
-```
-
-## Cenário 2: Datas não preenchidas
-```gherkin
-Given que não preenchi a data de início ou data de término
-When clico no botão "Confirmar Locação"
-Then devo ver a mensagem de erro "Por favor, preencha todas as datas obrigatórias"
-And devo permanecer na página de detalhes da locação
-```
-
-## Cenário 3: Item indisponível
-```gherkin
-Given que iniciei uma locação para o veículo "Fiat Uno"
-And outro usuário reservou o mesmo veículo no mesmo período
-When tento confirmar a locação
-Then devo ver a mensagem "Este item não está mais disponível para o período selecionado"
-And devo ser redirecionado para a listagem
-```
-
-### RNFs
-- RNF-13
-- RNF-14
-- RNF-01
-
----
-
-# HISTÓRIA 8 – PAGAMENTO
-
-## Cenário 1: Cartão aprovado
-```gherkin
-Given que confirmei uma locação com valor de R$ 1.350,00
-And estou na página de pagamento
-When seleciono a forma de pagamento "Cartão de Crédito"
-And preencho os dados do cartão
-And clico em "Pagar"
-Then devo ver a mensagem "Pagamento aprovado com sucesso"
-And devo ser redirecionado para a página de confirmação
-And a locação deve mudar o status para "Ativa"
-And devo receber um e-mail com os detalhes da locação
-```
-
-## Cenário 2: Pagamento recusado
-```gherkin
-Given que confirmei uma locação
-And estou na página de pagamento
-When tento realizar o pagamento com um cartão sem saldo
-Then devo ver a mensagem "Pagamento recusado. Tente outro método de pagamento."
-And a locação deve permanecer com status "Pendente de Pagamento"
-```
-
-## Cenário 3: PIX
-```gherkin
-Given que confirmei uma locação
-When seleciono a forma de pagamento "PIX"
-Then devo ver um QR Code para pagamento
-And devo ver o código PIX copia e cola
-And a locação deve ficar com status "Aguardando Pagamento"
-```
-
-### RNFs
-- RNF-15
-- RNF-16
-- RNF-17
-- RNF-02
-
----
-
-# HISTÓRIA 9 – TEMPO RESTANTE
-
-## Cenário 1
-```gherkin
-Given que tenho uma locação ativa
-And a data de término é "2026-03-10"
-And a data atual é "2026-03-05"
-When acesso a página "Meus Aluguéis"
-Then devo ver "5 dias restantes" para essa locação
-```
-
-## Cenário 2
-```gherkin
-Given que tenho uma locação ativa
-And faltam 2 dias para o término
-When acesso a página "Meus Aluguéis"
-Then devo ver um alerta destacado "⚠️ Faltam 2 dias para devolução"
-```
-
-## Cenário 3
-```gherkin
-Given que tenho uma locação ativa
-And a data de término foi ultrapassada
-When acesso a página "Meus Aluguéis"
-Then devo ver "Locação vencida há X dias" em vermelho
-And devo ver "Entre em contato para regularização"
-```
-
----
-
-# HISTÓRIA 10 – CANCELAR LOCAÇÃO
+### Cenário 1: Cartão aprovado
 
 ```gherkin
 Given que tenho uma locação com status "Pendente de Pagamento"
-When cancelo a locação
-Then status deve mudar para "Cancelada"
-And o item deve ficar disponível novamente
+And estou na página de pagamento
+When seleciono a forma de pagamento "Cartão de Crédito"
+And realizo o pagamento com sucesso
+Then devo ver a mensagem "Pagamento aprovado com sucesso"
+And a locação deve mudar o status para "Ativa"
 ```
+
+### Cenário 2: Pagamento recusado
+
+```gherkin
+Given que tenho uma locação com status "Pendente de Pagamento"
+When tento realizar o pagamento e ele é recusado
+Then devo ver a mensagem "Pagamento recusado"
+And a locação deve permanecer "Pendente de Pagamento"
+```
+
+### Cenário 3: PIX
+
+```gherkin
+Given que tenho uma locação com status "Pendente de Pagamento"
+When seleciono a forma de pagamento "PIX"
+Then devo ver um QR Code para pagamento
+And a locação deve ficar com status "Aguardando Pagamento"
+```
+
+### Critérios Não Funcionais
+
+- RNF-15: Timeout 30s  
+- RNF-16: Retry automático  
+- RNF-17: Idempotência  
+- RNF-02: HTTPS/TLS para dados sensíveis  
 
 ---
 
-# HISTÓRIA 11 – PAINEL ADMIN
+## HISTÓRIA 7 – TEMPO RESTANTE
+
+### Cenário 1: Mostrar dias restantes
+
+```gherkin
+Given que tenho uma locação ativa com data final "2026-03-10"
+And a data atual é "2026-03-05"
+When acesso a tela de "Minhas Locações"
+Then devo ver "5 dias restantes"
+```
+
+### Cenário 2: Próxima do vencimento
+
+```gherkin
+Given que tenho uma locação ativa
+And faltam 2 dias para o término
+When acesso a tela de "Minhas Locações"
+Then devo ver um alerta de vencimento
+```
+
+### Cenário 3: Vencida
+
+```gherkin
+Given que tenho uma locação ativa
+And a data de término foi ultrapassada
+When acesso a tela de "Minhas Locações"
+Then devo ver a locação como "Vencida"
+```
+
+### Critérios Não Funcionais
+
+- RNF-18: Precisão temporal  
+- RNF-19: Notificações proativas (opcional)  
+
+---
+
+## HISTÓRIA 8 – PAINEL ADMIN
+
+### Cenário 1: Admin acessa painel
 
 ```gherkin
 Given que sou um usuário com perfil "Administrador"
+And estou autenticado
 When acesso "/admin/dashboard"
 Then devo ver o painel administrativo
 ```
 
+### Cenário 2: Usuário comum bloqueado
+
+```gherkin
+Given que sou um usuário autenticado sem perfil de administrador
+When acesso "/admin/dashboard"
+Then devo ser bloqueado por permissão
+```
+
+### Critérios Não Funcionais
+
+- RNF-22: RBAC no backend  
+- RNF-20: Auditoria de acesso  
+- RNF-01: Carregar em até 2s  
+
 ---
 
-# HISTÓRIA 12 – CADASTRAR ITEM
+## HISTÓRIA 9 – CADASTRAR ITEM
+
+### Cenário 1: Cadastrar veículo
 
 ```gherkin
 Given que sou administrador autenticado
-When cadastro um novo veículo
-Then o status deve ser "Disponível"
+When cadastro um novo veículo com placa única
+Then o item deve ser salvo
+And o status deve ser "Disponível"
 ```
+
+### Cenário 2: Placa duplicada
+
+```gherkin
+Given que já existe um veículo com placa "ABC-1234"
+When tento cadastrar um novo veículo com placa "ABC-1234"
+Then devo ver erro "Placa já cadastrada"
+And o cadastro não deve ser concluído
+```
+
+### Critérios Não Funcionais
+
+- RNF-23: Upload 5MB  
+- RNF-24: Resize automático  
+- RNF-22: RBAC  
+- RNF-01: Resposta em até 3s  
 
 ---
 
-# HISTÓRIA 13 – LISTAR ITENS ADMIN
+## HISTÓRIA 10 – LISTAR ITENS ADMIN
+
+### Cenário 1: Listar itens
 
 ```gherkin
-Given que sou administrador
+Given que sou administrador autenticado
 When acesso "Admin - Veículos"
-Then devo ver veículos com status diversos
+Then devo ver a lista de veículos cadastrados
 ```
+
+### Critérios Não Funcionais
+
+- RNF-07: Paginação  
+- RNF-25: Filtros sem reload (se implementado)  
+- RNF-01: Carregar em até 2s  
 
 ---
 
-# HISTÓRIA 14 – LISTAR USUÁRIOS
+## HISTÓRIA 11 – LISTAR USUÁRIOS
+
+### Cenário 1: Listar usuários
 
 ```gherkin
-Given que sou administrador
+Given que sou administrador autenticado
 When acesso "Admin - Usuários"
-Then devo ver lista paginada
+Then devo ver a lista paginada de usuários
 ```
+
+### Critérios Não Funcionais
+
+- RNF-26: LGPD (mascaramento)  
+- RNF-22: RBAC  
+- RNF-01: Carregar em até 2s  
 
 ---
 
-# HISTÓRIA 15 – PROMOVER USUÁRIO
+## HISTÓRIA 12 – PROMOVER USUÁRIO (TORNAR ADMIN)
+
+### Cenário 1: Promover usuário
 
 ```gherkin
-Given que sou administrador
-When promovo usuário a administrador
-Then perfil deve mudar para "Administrador"
+Given que sou administrador autenticado
+And existe um usuário "João" com perfil "Cliente"
+When clico em "Tornar Admin"
+Then o perfil de "João" deve mudar para "Administrador"
 ```
+
+### Critérios Não Funcionais
+
+- RNF-20: Auditoria  
+- RNF-27: Hierarquia de permissões (se aplicável)  
+- RNF-22: RBAC  
 
 ---
 
-# HISTÓRIA 16 – DESATIVAR USUÁRIO
+## HISTÓRIA 13 – DESATIVAR USUÁRIO
+
+### Cenário 1: Desativar usuário sem locação ativa
 
 ```gherkin
-Given que sou administrador
-When desativo usuário
-Then status deve mudar para "Inativo"
+Given que sou administrador autenticado
+And existe um usuário "Carlos" ativo
+And "Carlos" não possui locações em andamento
+When desativo o usuário
+Then o status deve mudar para "Inativo"
+And o usuário não deve conseguir fazer login
 ```
+
+### Cenário 2: Bloquear desativação com locação ativa
+
+```gherkin
+Given que existe um usuário com locação em andamento
+When tento desativar o usuário
+Then devo ver erro "Não é possível desativar usuário com locações ativas"
+```
+
+### Critérios Não Funcionais
+
+- RNF-28: Soft delete  
+- RNF-29: Notificação de status  
+- RNF-20: Auditoria  
+- RNF-22: RBAC  
 
 ---
 
-# TABELA COMPLETA DE RNFs
+## TABELA COMPLETA DE RNFs
 
 | ID | Descrição | Categoria | Prioridade |
-|----|------------|------------|------------|
+|----|----------|----------|------------|
 | RNF-01 | Performance | Performance | Must |
 | RNF-02 | Segurança dados | Segurança | Must |
 | RNF-03 | Responsividade | Usabilidade | Must |
@@ -529,7 +567,3 @@ Then status deve mudar para "Inativo"
 | RNF-30 | Uptime 99.5% | Disponibilidade | Must |
 | RNF-31 | Backup diário | Recuperação | Must |
 | RNF-32 | Escalabilidade | Escalabilidade | Should |
-
----
-
-
