@@ -24,9 +24,6 @@
 
 11)  HU11 - Como administrador, quero listar usuários cadastrados, para acompanhar a base de clientes e administrar permissões.
 
-12)  HU12 - Como administrador, quero tornar um usuário administrador, para delegar tarefas de gestão do sistema.
-
-13) HU13 - Como administrador, quero desativar um usuário, para impedir o uso indevido do sistema e manter a segurança operacional.
 
 ---
 
@@ -47,8 +44,7 @@
 | 9  | Cadastrar item | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 10 | Listar itens (admin) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | 11 | Listar usuários | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 12 | Tornar admin | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| 13 | Desativar usuário | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+
 
 **Observação (para manter INVEST):**  
 As histórias **4, 5, 6 e 7** dependem de existir uma **locação criada com datas**. Como a lista não possui uma história explícita de “definir datas” e “confirmar criação”, isso deve ser tratado como **critério de aceite** dentro da História 4 (iniciar locação), garantindo que ela permaneça estimável e testável.
@@ -86,10 +82,7 @@ As histórias **4, 5, 6 e 7** dependem de existir uma **locação criada com dat
 
 ## Could Have (C) — Desejável, mas opcional no curto prazo
 
-| ID | História | Justificativa |
-|----|----------|---------------|
-| 12 | Tornar um usuário administrador | Facilita operação, mas pode ser resolvido manualmente inicialmente |
-| 13 | Desativar um usuário | Importante para moderação, mas pode ser postergado para reduzir complexidade |
+Nenhuma das histórias listadas foi classificada como "Could Have" nesta entrega.
 
 ---
 
