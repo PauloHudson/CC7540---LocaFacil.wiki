@@ -2,31 +2,31 @@
 
 ## Lista de Histórias
 
-1) Como visitante, quero me cadastrar informando meus dados, para criar uma conta e poder acessar a plataforma.
+1) HU1 -  Como visitante, quero me cadastrar informando meus dados, para criar uma conta e poder acessar a plataforma.
 
-2) Como visitante, quero fazer login com minhas credenciais, para entrar na plataforma e utilizar as funcionalidades de locação.
+2) HU2 - Como visitante, quero fazer login com minhas credenciais, para entrar na plataforma e utilizar as funcionalidades de locação.
 
-3) Como usuário autenticado, quero visualizar a listagem de veículos e eletrônicos disponíveis, para escolher um veículo para locação.
+3) HU3 - Como usuário autenticado, quero visualizar a listagem de veículos e eletrônicos disponíveis, para escolher um veículo para locação.
 
-4) Como usuário autenticado, quero iniciar uma locação a partir de um item selecionado, para prosseguir com o processo de reserva do veículo ou eletrônico.
+4) HU4 - Como usuário autenticado, quero iniciar uma locação a partir de um item selecionado, para prosseguir com o processo de reserva do veículo ou eletrônico.
 
-5) Como usuário autenticado, quero selecionar uma opção de seguro ao locar um veículo, para reduzir riscos e aumentar minha segurança durante o uso.
+5) HU5 - Como usuário autenticado, quero selecionar uma opção de seguro ao locar um veículo, para reduzir riscos e aumentar minha segurança durante o uso.
 
-6) Como usuário autenticado, quero realizar o pagamento de uma locação escolhendo um método de pagamento, para finalizar a contratação e validar a locação.
+6)  HU6 -Como usuário autenticado, quero realizar o pagamento de uma locação escolhendo um método de pagamento, para finalizar a contratação e validar a locação.
 
-7) Como usuário autenticado, quero ver o tempo restante da minha locação, para me organizar para devolução e evitar problemas com atraso.
+7)  HU7 -Como usuário autenticado, quero ver o tempo restante da minha locação, para me organizar para devolução e evitar problemas com atraso.
 
-8) Como administrador, quero acessar um painel administrativo, para gerenciar os recursos do sistema de forma centralizada.
+8)  HU8 -Como administrador, quero acessar um painel administrativo, para gerenciar os recursos do sistema de forma centralizada.
 
-9) Como administrador, quero cadastrar um veículo ou eletrônico com suas informações, para disponibilizá-lo para locação na plataforma.
+9)  HU9 -Como administrador, quero cadastrar um veículo ou eletrônico com suas informações, para disponibilizá-lo para locação na plataforma.
 
-10) Como administrador, quero listar os veículos e eletrônicos cadastrados, para auditar e controlar o catálogo disponível.
+10)  HU10 - Como administrador, quero listar os veículos e eletrônicos cadastrados, para auditar e controlar o catálogo disponível.
 
-11) Como administrador, quero listar usuários cadastrados, para acompanhar a base de clientes e administrar permissões.
+11)  HU11 - Como administrador, quero listar usuários cadastrados, para acompanhar a base de clientes e administrar permissões.
 
-12) Como administrador, quero tornar um usuário administrador, para delegar tarefas de gestão do sistema.
+12)  HU12 - Como administrador, quero tornar um usuário administrador, para delegar tarefas de gestão do sistema.
 
-13) Como administrador, quero desativar um usuário, para impedir o uso indevido do sistema e manter a segurança operacional.
+13) HU13 - Como administrador, quero desativar um usuário, para impedir o uso indevido do sistema e manter a segurança operacional.
 
 ---
 
