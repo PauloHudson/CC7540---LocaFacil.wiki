@@ -473,90 +473,31 @@ Then devo ver a lista paginada de usuários
 - RNF-22: RBAC  
 - RNF-01: Carregar em até 2s  
 
----
-
-## HISTÓRIA 12 – PROMOVER USUÁRIO (TORNAR ADMIN)
-
-### Cenário 1: Promover usuário
-
-```gherkin
-Given que sou administrador autenticado
-And existe um usuário "João" com perfil "Cliente"
-When clico em "Tornar Admin"
-Then o perfil de "João" deve mudar para "Administrador"
-```
-
-### Critérios Não Funcionais
-
-- RNF-20: Auditoria  
-- RNF-27: Hierarquia de permissões (se aplicável)  
-- RNF-22: RBAC  
-
----
-
-## HISTÓRIA 13 – DESATIVAR USUÁRIO
-
-### Cenário 1: Desativar usuário sem locação ativa
-
-```gherkin
-Given que sou administrador autenticado
-And existe um usuário "Carlos" ativo
-And "Carlos" não possui locações em andamento
-When desativo o usuário
-Then o status deve mudar para "Inativo"
-And o usuário não deve conseguir fazer login
-```
-
-### Cenário 2: Bloquear desativação com locação ativa
-
-```gherkin
-Given que existe um usuário com locação em andamento
-When tento desativar o usuário
-Then devo ver erro "Não é possível desativar usuário com locações ativas"
-```
-
-### Critérios Não Funcionais
-
-- RNF-28: Soft delete  
-- RNF-29: Notificação de status  
-- RNF-20: Auditoria  
-- RNF-22: RBAC  
-
----
-
-## TABELA COMPLETA DE RNFs
+## TABELA DE REQUISITOS NÃO FUNCIONAIS
 
 | ID | Descrição | Categoria | Prioridade |
-|----|----------|----------|------------|
+|----|-----------|-----------|------------|
 | RNF-01 | Performance | Performance | Must |
-| RNF-02 | Segurança dados | Segurança | Must |
+| RNF-02 | Segurança de dados | Segurança | Must |
 | RNF-03 | Responsividade | Usabilidade | Must |
-| RNF-04 | Validação dupla | Confiabilidade | Must |
+| RNF-04 | Validação dupla (frontend e backend) | Confiabilidade | Must |
 | RNF-05 | Sessão JWT | Segurança | Must |
 | RNF-06 | Anti brute force | Segurança | Should |
 | RNF-07 | Paginação | Usabilidade | Should |
-| RNF-08 | WebP | Performance | Should |
-| RNF-09 | Persistência estado | Usabilidade | Could |
-| RNF-10 | ISO 8601 | Padronização | Must |
-| RNF-11 | Bloqueio datas | Confiabilidade | Must |
+| RNF-08 | Imagens em WebP | Performance | Should |
+| RNF-10 | Datas em padrão ISO 8601 | Padronização | Must |
+| RNF-11 | Bloqueio de datas reservadas | Confiabilidade | Must |
 | RNF-12 | Regras configuráveis | Manutenibilidade | Should |
-| RNF-13 | Validação disponibilidade | Confiabilidade | Must |
-| RNF-14 | ACID | Integridade | Must |
-| RNF-15 | Timeout 30s | Confiabilidade | Must |
+| RNF-13 | Validação de disponibilidade | Confiabilidade | Must |
+| RNF-14 | Transações ACID | Integridade | Must |
+| RNF-15 | Timeout de 30 segundos | Confiabilidade | Must |
 | RNF-16 | Retry automático | Confiabilidade | Should |
 | RNF-17 | Idempotência | Confiabilidade | Must |
 | RNF-18 | Precisão temporal | Precisão | Should |
 | RNF-19 | Notificação prévia | Usabilidade | Could |
 | RNF-20 | Auditoria | Rastreabilidade | Must |
-| RNF-21 | Regras configuráveis cancelamento | Manutenibilidade | Could |
-| RNF-22 | RBAC | Segurança | Must |
-| RNF-23 | Upload 5MB | Usabilidade | Should |
-| RNF-24 | Resize automático | Performance | Should |
-| RNF-25 | Filtro sem reload | Usabilidade | Could |
-| RNF-26 | LGPD | Segurança | Must |
-| RNF-27 | Hierarquia permissões | Segurança | Could |
-| RNF-28 | Soft delete | Integridade | Should |
-| RNF-29 | Notificação status | Transparência | Should |
-| RNF-30 | Uptime 99.5% | Disponibilidade | Must |
-| RNF-31 | Backup diário | Recuperação | Must |
-| RNF-32 | Escalabilidade | Escalabilidade | Should |
+| RNF-22 | RBAC (controle de acesso por papel) | Segurança | Must |
+| RNF-23 | Upload máximo de 5MB | Usabilidade | Should |
+| RNF-24 | Resize automático de imagens | Performance | Should |
+| RNF-25 | Filtros sem recarregar a página | Usabilidade | Could |
+| RNF-26 | Conformidade com LGPD | Segurança | Must |
