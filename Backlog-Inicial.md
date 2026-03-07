@@ -8,7 +8,7 @@
 
 3) HU3 - Como usuário autenticado, quero visualizar a listagem de veículos e eletrônicos disponíveis, para escolher um veículo para locação.
 
-4) HU4 - Como usuário autenticado, quero iniciar uma locação a partir de um item selecionado, para prosseguir com o processo de reserva do veículo ou eletrônico.
+4) HU4 - Como usuário autenticado, quero iniciar uma locação a partir de um item selecionado, visualizando mais informações sobre o produto e adicionando informações sobre a locação para prosseguir com o processo de reserva do veículo ou eletrônico.
 
 5) HU5 - Como usuário autenticado, quero selecionar uma opção de seguro ao locar um veículo, para reduzir riscos e aumentar minha segurança durante o uso.
 
