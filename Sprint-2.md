@@ -10,6 +10,7 @@
 8)  HU8 -Como administrador, quero acessar um painel administrativo, para gerenciar os recursos do sistema de forma centralizada.
 
 
+![Sprint2](https://github.com/PauloHudson/CC7540---LocaFacil/blob/main/Sprint2.png)
 ## Tarefas Sprint 2
 
 
