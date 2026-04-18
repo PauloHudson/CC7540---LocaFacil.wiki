@@ -11,6 +11,9 @@
 
 
 ![Sprint2](https://github.com/PauloHudson/CC7540---LocaFacil/blob/main/Sprint2.png)
+
+https://trello.com/b/FKhS0ZvD/sprint
+
 ## Tarefas Sprint 2
 
 
