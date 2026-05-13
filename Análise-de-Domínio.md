@@ -8,10 +8,6 @@
 | CSS | 24.5% |
 | HTML | 0.4% |
 
-**Repositório:** [PauloHudson/CC7540---LocaFacil](https://github.com/PauloHudson/CC7540---LocaFacil)  
-**ID do Repositório:** 1152215332  
-**URL:** https://github.com/PauloHudson/CC7540---LocaFacil
-
 ---
 
 ## 📋 Linha de Produto de Software (LPS)
