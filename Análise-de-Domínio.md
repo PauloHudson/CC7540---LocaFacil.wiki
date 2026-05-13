@@ -1,9 +1,5 @@
 # Análise de Domínio - LocaFacil
 
----
-
-## 📋 Linha de Produto de Software (LPS)
-
 ### 1. Requisitos da LPS
 
 #### ✅ Requisitos Comuns (Obrigatórios)
