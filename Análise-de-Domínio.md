@@ -190,7 +190,7 @@ LocaFacil LPS
 #### 🎁 Casos de Uso Opcionais
 
 8. **UC008 - Adicionar Seguro à Locação**
-   - Ator: Usu��rio Autenticado
+   - Ator: Usuário Autenticado
    - Descrição: Contratar cobertura adicional
    - Fluxo: Selecionar Tipo Seguro → Calcular Taxa → Confirmar
    - Pré-condição: Locação em processo
