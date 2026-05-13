@@ -1,13 +1,5 @@
 # Análise de Domínio - LocaFacil
 
-## 📊 Composição do Repositório
-
-| Linguagem | Percentual |
-|-----------|-----------|
-| JavaScript | 75.1% |
-| CSS | 24.5% |
-| HTML | 0.4% |
-
 ---
 
 ## 📋 Linha de Produto de Software (LPS)
