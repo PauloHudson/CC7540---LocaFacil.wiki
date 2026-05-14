@@ -433,9 +433,3 @@ A Linha de Produto de Software (LPS) LocaFacil foi modelada para permitir:
 ✅ **Manutenibilidade:** Código centralizado e organizado por camadas  
 
 Os dois produtos apresentados (Premium e Express) demonstram como a LPS pode suportar tanto usuários que buscam soluções premium quanto aqueles que precisam de opções mais acessíveis.
-
----
-
-**Última Atualização:** 2026-05-13  
-**Responsável:** NathanGblOk  
-**Repositório:** [PauloHudson/CC7540---LocaFacil](https://github.com/PauloHudson/CC7540---LocaFacil)
